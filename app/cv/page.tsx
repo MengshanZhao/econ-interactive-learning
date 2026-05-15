@@ -1,5 +1,7 @@
 import { Button } from "@/components/ui/button"
-import { Download, ExternalLink } from "lucide-react"
+import { Download } from "lucide-react"
+
+const cvPath = "/CV/CV_Mengshan_Zhao.pdf"
 
 export default function CVPage() {
   return (
@@ -10,7 +12,7 @@ export default function CVPage() {
           <h1 className="text-4xl md:text-5xl font-bold mb-6">Curriculum Vitae</h1>
           <div className="mt-8">
             <Button asChild className="bg-[#FFC107] hover:bg-[#FFA000] text-black px-6 py-2 rounded-full font-semibold transition-colors">
-              <a href="/CV/CV_Mengshan_Oct4.pdf" download>
+              <a href={cvPath} download>
                 <Download className="mr-2 h-4 w-4" /> Download CV
               </a>
             </Button>
@@ -156,7 +158,7 @@ export default function CVPage() {
               <h3 className="text-2xl font-bold mb-6 pb-2 border-b border-gray-200 text-gray-800">Conference Presentations</h3>
               <div className="space-y-6">
                 <div>
-                  <h4 className="text-lg font-semibold text-gray-800 mb-2">Competing for Clean Air: Dynamic Incentives in China's Environmental Protection Interviews</h4>
+                  <h4 className="text-lg font-semibold text-gray-800 mb-2">When the Worst Compete: Strategic Responses to Environmental Protection Interviews in China</h4>
                   <div className="ml-4">
                     <p className="text-gray-600 italic mb-1">2025: Association of Environmental and Resource Economists (AERE, May), Western Economic Association International (WEAI, June), WSU Student Seminar (Nov), selected for presentation at 2025 AAEA Annual Meeting</p>
                     <p className="text-gray-600 italic">2024: Northwest Development Workshop (June 2024)</p>
@@ -202,7 +204,7 @@ export default function CVPage() {
                   <h5 className="text-lg font-semibold text-gray-800">When the Worst Compete: Strategic Responses to Environmental Protection Interviews in China</h5>
                   <p className="text-gray-600 italic">Draft available upon request</p>
                   <p className="text-gray-600">
-                    This paper explores the dynamic incentives embedded in ranking-based environmental governance, investigating how governments strategically respond to competitive performance evaluations. Using China's Environmental Protection Interview (EPI)—a high-profile, ranking-driven policy targeting underperforming cities—as an empirical case, I leverage high-frequency air-quality data and a difference-in-differences framework to analyze behavior under pressure. Contrary to existing literature, which typically estimates modest pollution reductions for formally sanctioned cities, my analysis shows that cities preemptively reduce PM2.5 by approximately 15.7 μg/m³, nearly four times prior estimates when facing the risk of evaluation sanctions. These reductions exhibit pronounced seasonality, peaking at evaluation periods, indicating short-term strategic efforts by local governments to enhance rankings. The policy also yields measurable healthcare cost savings primarily during narrow evaluation windows. Political factors shape these responses: cities with extensive elite ties intensify short term reductions around evaluation periods, whereas those near capital region oversight sustain steadier improvements throughout the year. Importantly, political connections shift effort across the calendar without increasing the total annual effect. A tournament model explains why elite ties and geographic adjacency generate different patterns by separating rank loss costs from pollution damage costs. Taken together, the findings highlight both the advantages and drawbacks of rank-ordered policy design and underscore the importance of aligning short-term incentives with long-term public-health goals.
+                    This paper explores the dynamic incentives embedded in ranking-based environmental governance, investigating how governments strategically respond to competitive performance evaluations. Using China's Environmental Protection Interview (EPI): a high-profile, ranking-driven policy targeting underperforming cities as an empirical case, I leverage high-frequency air-quality data and a Callaway-Sant'Anna difference-in-differences framework to analyze behavior under pressure. Contrary to existing literature, which typically estimates modest pollution reductions for formally sanctioned cities, my analysis shows that cities at risk of being treated reduce PM2.5 by approximately 12.6 μg/m³, nearly three times prior estimates when facing the risk of evaluation sanctions. These reductions show clear seasonality: peaking at 21.7 μg/m³ in December and weakening midyear, consistent with short-term strategic abatement around evaluation windows. The policy also generates measurable healthcare cost savings during the evaluation periods. Political factors shape these responses: cities with extensive elite ties intensify short term reductions around evaluation periods, whereas those near capital region oversight sustain steadier improvements throughout the year. Importantly, political connections shift effort across the calendar without increasing the total annual effect. A tournament model explains why elite ties and geographic adjacency generate different patterns by separating rank loss costs from pollution damage costs. Taken together, the findings highlight both the advantages and drawbacks of rank-ordered policy design and underscore the importance of aligning short-term incentives with long-term public-health goals.
                   </p>
                 </div>
               </div>
@@ -220,8 +222,16 @@ export default function CVPage() {
                   </div>
 
                   <div>
+                    <h5 className="text-lg font-semibold text-gray-800 mb-2">Accuracy Can Reward Collapse: A Field Audit of LLM Survey Respondents</h5>
+                    <p className="text-gray-600 italic mb-2">Draft available</p>
+                    <p className="text-gray-600">
+                      LLM respondent simulation is increasingly used to approximate human survey responses, but average accuracy can be misleading when a simulator collapses onto the cohort's most common direction of change. This audit uses a six-month Nigerian caregiver field trial to compare direct structured-context LLM prompting, supervised RandomForest prediction, and Layered Respondent Simulation across raw error, mean-matched error, variance preservation, severe-tail recall, individual residual alignment, and item-covariance diagnostics. The results show that respondent simulation has no single validity score: interpolation can win when per-item anchors exist, while explicit population-prior design is needed when anchors are weak or absent.
+                    </p>
+                  </div>
+
+                  <div>
                     <h5 className="text-lg font-semibold text-gray-800 mb-2">Assessing the Impact of Organic Farm Training on Crop Productivity by Gender</h5>
-                    <p className="text-gray-600 italic mb-2">with Shanthi Manian, Gregmar I. Galinato, Seollee Park, Suzette P. Galinato, Christian Paul L. Fang, Amelia Bello, Shaira Mae C. Calayugan, and Lorna Sister</p>
+                    <p className="text-gray-600 italic mb-2">with Shanthi Manian, Gregmar I. Galinato, Seollee Park, Suzette P. Galinato, Christian Paul L. Fang, Amelia Bello, Shaira Mae C. Calayugan, and Lorna Sister; draft currently under review</p>
                     <p className="text-gray-600">
                       The objective of this article is to determine the impact of teaching organic vegetable technology interventions on household labor use and labor productivity across genders. We conduct a randomized controlled trial where we introduce household organic vegetable training to vegetable farmers in rural farm households in the Philippines. We find a (1) significant increase in female labor man-days and workers attributed to the organic vegetable technology intervention during the fertilizer, pesticide, and, to a lesser extent, harvesting stages of production for low wealth households and farms that plant multiple types of vegetables. When we(2) examine the high wealth households and those that plant only one type of crop, the effect of the intervention on female labor is either negative or insignificant. The difference in impact of the intervention by wealth is likely due to the low wealth households employing labor intensive agricultural technology while high wealth households employ capital intensive technology. Prior to the intervention, male household labor productivity is larger than female household labor productivity. After the intervention, there was a reduction in the gender labor productivity gap for low wealth households but the impact is not significant. Our results point to the potential for introducing organic technology and practices during the entire production process as a means of reducing the gender labor productivity gap for low-wealth households that utilize labor-intensive agricultural technology.
                     </p>
@@ -290,7 +300,7 @@ export default function CVPage() {
         <div className="container mx-auto px-4 text-center">
           <h2 className="text-2xl font-bold mb-6 text-gray-800">Need a printable version?</h2>
           <Button asChild className="bg-[#FFC107] hover:bg-[#FFA000] text-black px-6 py-2 rounded-full font-semibold transition-colors">
-            <a href="/CV/CV_Mengshan_Oct4.pdf" download>
+            <a href={cvPath} download>
               <Download className="mr-2 h-4 w-4" /> Download Full CV (PDF)
             </a>
           </Button>

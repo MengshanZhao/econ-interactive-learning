@@ -10,13 +10,12 @@ export default function ResearchPage() {
         <div className="container mx-auto px-4">
           <h1 className="text-4xl md:text-5xl font-bold mb-6">Research</h1>
           <p className="text-xl max-w-3xl">
-            My research focuses on development economics, health outcomes, and environmental policy. I use econometric
-            methods, field experiments, and data analysis to address important questions in these areas.
+            My research spans development, health, environmental policy, and social simulation. I combine econometric
+            methods, randomized field experiments, administrative and survey data, and LLM-based simulation audits to
+            study policy design and household decision-making.
           </p>
         </div>
       </section>
-
-      {/* Fieldwork Highlight moved below Working Papers */}
 
       {/* Working Papers */}
       <section className="py-16 bg-card" id="working-papers">
@@ -29,7 +28,7 @@ export default function ResearchPage() {
               id="clean-air"
             >
               <h3 className="text-2xl font-bold mb-3 text-foreground">
-                Competing for Clean Air: Dynamic Incentives in China's Environmental Protection Interviews
+                When the Worst Compete: Strategic Responses to Environmental Protection Interviews in China
                 <span className="text-lg font-semibold text-[color:hsl(var(--primary))] ml-2">(Job Market Paper)</span>
               </h3>
               <div className="flex flex-wrap gap-4 mb-4 text-foreground">
@@ -39,7 +38,13 @@ export default function ResearchPage() {
                 </div>
               </div>
               <p className="text-foreground mb-6">
-                This study examines the Environmental Protection Interview (EPI), a campaign-style environmental policy in China that subjects poorly performing cities to central government scrutiny. Using near real-time air quality data from the Tracking Air Pollution in China (TAP) project and a Difference-in-Differences approach, I demonstrate that previous studies substantially underestimated the policy's impact by overlooking its dynamic competitive structure. I show that cities at risk of being interviewed (top 15 most polluted) achieve PM2.5 reductions of 15.7 μg/m³—nearly four times larger than previous estimates that focused only on initially interviewed cities. The effects are most pronounced at year-end, coinciding with annual evaluations, and lead to significant reductions in household healthcare expenditures, revealing how local governments strategically respond to the EPI's ranking system.
+                This paper studies the dynamic incentives embedded in China's Environmental Protection Interview (EPI),
+                a ranking-driven policy that targets underperforming cities. Using high-frequency air-quality data and a
+                Callaway-Sant'Anna difference-in-differences framework, I show that cities at risk of being treated reduce
+                PM2.5 by approximately 12.6 μg/m³, nearly three times prior estimates. Reductions peak around 21.7 μg/m³
+                in December, consistent with strategic abatement near evaluation windows, and generate measurable
+                healthcare cost savings during those periods. Political ties and proximity to capital-region oversight
+                shape when cities exert effort, highlighting both the promise and limits of rank-ordered policy design.
               </p>
               <div className="mb-6">
                 <a
@@ -66,65 +71,63 @@ export default function ResearchPage() {
 
             <div
               className="bg-card rounded-lg shadow-md p-8 hover:shadow-xl transition-shadow duration-300"
+              id="llm-survey-respondents"
+            >
+              <h3 className="text-2xl font-bold mb-3 text-foreground">
+                Accuracy Can Reward Collapse: A Field Audit of LLM Survey Respondents
+              </h3>
+              <div className="flex flex-wrap gap-4 mb-4 text-foreground">
+                <div className="flex items-center">
+                  <Calendar className="h-5 w-5 mr-2 text-foreground" />
+                  <span>Draft Available</span>
+                </div>
+              </div>
+              <p className="text-foreground mb-6">
+                This paper audits LLM respondent simulation in a six-month Nigerian caregiver field trial, showing that
+                average accuracy can reward models that collapse onto the cohort's most common direction of change. I
+                compare direct structured-context LLM prompting, supervised RandomForest prediction, and Layered
+                Respondent Simulation across five fidelity axes: raw error, mean-matched error, variance preservation,
+                severe-tail recall, and individual residual alignment. The results show that respondent simulation has
+                no single validity score: interpolation can win when strong item anchors exist, while explicit
+                population-prior design is needed for weak-anchor outcomes and distributional realism.
+              </p>
+              <div className="mb-6">
+                <a
+                  href="https://drive.google.com/file/d/1N3gOFo52ymm5tbo5tyaiwlS49XuzoPMD/view?usp=sharing"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 px-4 py-2 bg-[color:hsl(var(--primary))] text-white rounded-lg hover:opacity-90 transition-opacity"
+                >
+                  <Download className="h-5 w-5" />
+                  <span>Download Draft</span>
+                </a>
+              </div>
+            </div>
+
+            <div
+              className="bg-card rounded-lg shadow-md p-8 hover:shadow-xl transition-shadow duration-300"
               id="birth-timing"
             >
               <h3 className="text-2xl font-bold mb-3 text-foreground">
-                Birth Timing Decisions, China's Two-Child Allowance, and Women's Human Capital
+                Family Plans and Planning Policy: The Role of Women's Human Capital in Shaping China's Fertility Trends
               </h3>
               <div className="flex flex-wrap gap-4 mb-4 text-foreground">
                 <div className="flex items-center">
                   <Calendar className="h-5 w-5 mr-2 text-foreground" />
-                  <span>January 2023 - Current</span>
+                  <span>Draft available upon request</span>
                 </div>
                 <div className="flex items-center">
                   <User className="h-5 w-5 mr-2 text-foreground" />
-                  <span>with Ben Cowan</span>
+                  <span>with Benjamin Cowan</span>
                 </div>
               </div>
               <p className="text-foreground mb-6">
-                This research critically examines the decline in fertility rates in China beginning in the 1980s when the one-child policy was introduced, focusing on the transition to the two-child policy. I employ a two-stage, discrete-choice model that enables individuals to make fertility decisions based on utility maximization. The model elucidates the roles and relationships of return rates on human-capital accumulation, personal value of the child, time costs associated with child-rearing, and potential penalties for non-compliance in shaping these decisions. Using Chinese Family Panel Survey data from 2010 to 2020 with a log-linear approach, I demonstrate that women with low wage returns to human capital are more likely to favor giving birth at least once, ceteris paribus.
-              </p>
-            </div>
-
-            <div className="bg-card rounded-lg shadow-md p-8 hover:shadow-xl transition-shadow duration-300">
-              <h3 className="text-2xl font-bold mb-3 text-foreground">Optimal Pricing Policies for Campus Parking</h3>
-              <div className="flex flex-wrap gap-4 mb-4 text-foreground">
-                <div className="flex items-center">
-                  <Calendar className="h-5 w-5 mr-2 text-foreground" />
-                  <span>January 2022 - Current</span>
-                </div>
-                <div className="flex items-center">
-                  <User className="h-5 w-5 mr-2 text-foreground" />
-                  <span>with Jake Wagner and D. Moore</span>
-                </div>
-              </div>
-              <p className="text-foreground mb-6">
-                This paper develops comprehensive economic models for optimizing campus parking pricing strategies to improve both efficiency and accessibility. We analyze various pricing mechanisms and their effects on parking utilization patterns, congestion reduction, and user satisfaction across different campus constituencies. The research provides actionable insights for university administrators seeking to balance revenue generation, parking availability, and equitable access for students, faculty, and staff.
-              </p>
-              <div className="bg-card p-4 rounded-lg mb-6">
-                <h4 className="font-semibold text-foreground mb-2">Presentations:</h4>
-                <ul className="list-disc list-inside text-foreground">
-                  <li>Region 10 Transportation Conference, October 2022</li>
-                </ul>
-              </div>
-            </div>
-
-            <div className="bg-card rounded-lg shadow-md p-8 hover:shadow-xl transition-shadow duration-300">
-              <h3 className="text-2xl font-bold mb-3 text-foreground">
-                The Impacts of COVID-19 on U.S. Containerized Agricultural Exports
-              </h3>
-              <div className="flex flex-wrap gap-4 mb-4 text-foreground">
-                <div className="flex items-center">
-                  <Calendar className="h-5 w-5 mr-2 text-foreground" />
-                  <span>January 2022 - Current</span>
-                </div>
-                <div className="flex items-center">
-                  <User className="h-5 w-5 mr-2 text-foreground" />
-                  <span>with Jake Wagner, Eric Jessup, and Bart Kenner</span>
-                </div>
-              </div>
-              <p className="text-foreground mb-6">
-                This study measures the impacts of COVID-19 on monthly U.S. containerized agricultural export volumes using a near-saturated fixed effects panel data model. Results show heterogeneous reductions in containerized agricultural export volumes through time: monthly exports fell by 4.6% from March 2020-May 2021, by 11.1% from May 2021-January 2022, and by 7.5% over the full period from March 2020-August 2022. Impacts vary significantly across origin ports (Long Beach, CA fell 25% vs. Houston, TX fell &lt;1%), commodities (cotton exports fell 25% while tobacco increased 27%), and destination countries (exports to China increased 12% while exports to Japan fell 26%). The analysis includes port-commodity, port-destination, and commodity-destination pairs to evaluate substitution effects at granular levels.
+                This paper investigates how women's higher education shapes fertility decisions in China under the
+                One-Child and Second-Child Policies. Using provincial college access at age 17 as an instrument and the
+                2020 China Family Panel Survey, we find that an additional year of education delays first birth and
+                reduces total fertility, especially higher-order births that would violate family planning rules. The
+                evidence points to formal employment and institutional penalties as important channels linking education
+                to greater policy compliance.
               </p>
             </div>
 
@@ -133,22 +136,97 @@ export default function ResearchPage() {
               id="organic-farming-gender"
             >
               <h3 className="text-2xl font-bold mb-3 text-foreground">
-                Assessing the Economic Impacts of Technological Intervention on Organic Vegetable Farm Profitability and Gender Roles in Organic Farming
+                Assessing the Impact of Organic Farm Training on Crop Productivity by Gender
               </h3>
               <div className="flex flex-wrap gap-4 mb-4 text-foreground">
                 <div className="flex items-center">
                   <Calendar className="h-5 w-5 mr-2 text-foreground" />
-                  <span>June 2024 - Current</span>
+                  <span>Draft currently under review</span>
                 </div>
                 <div className="flex items-center">
                   <User className="h-5 w-5 mr-2 text-foreground" />
-                  <span>with Prof. Galinato</span>
+                  <span>with Shanthi Manian, Gregmar I. Galinato, Seollee Park, Suzette P. Galinato, Christian Paul L. Fang, Amelia Bello, Shaira Mae C. Calayugan, and Lorna Sister</span>
                 </div>
               </div>
               <p className="text-foreground mb-6">
-                This study determines whether agricultural labor productivity across genders changes following the introduction of organic vegetable technologies through a randomized controlled trial with vegetable farmers in rural households in the Philippines. We introduce household training in the production and use of different organic vegetable technologies to examine gender-specific responses. Exposure to organic vegetable training significantly increased female labor during fertilizer and pesticide application stages for low-income households, with no significant effect for middle and high-income households. The intervention reduced labor productivity gaps across all income groups, with the largest effect for low-income households, pointing to the potential for organic vegetable technology as a means of reducing gender-based productivity disparities.
+                This randomized controlled trial evaluates how organic vegetable technology adoption affects crop
+                productivity and gendered labor allocation among 600 farming households in the Philippines. Training and
+                starter kits increased adoption of organic technologies, especially labor-intensive homemade fertilizers
+                and pesticides among poorer households. Aggregate labor effects mask important heterogeneity: poorer
+                households increased female labor in fertilizer and pesticide application, while wealthier households
+                reallocated labor toward market-ready inputs. The findings show how technology adoption can change
+                production processes and widen gender productivity gaps among poorer households.
               </p>
             </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Work in Progress */}
+      <section className="py-16 bg-card" id="work-in-progress">
+        <div className="container mx-auto px-4">
+          <h2 className="text-3xl font-bold mb-12 text-foreground">Work in Progress</h2>
+
+          <div className="space-y-12">
+            <div
+              className="bg-card rounded-lg shadow-md p-8 hover:shadow-xl transition-shadow duration-300"
+              id="maternal-health-project"
+            >
+              <h3 className="text-2xl font-bold mb-3 text-foreground">
+                Addressing Maternal Mental Health and Child Undernutrition in Nigeria through Psychological Support
+              </h3>
+              <div className="flex flex-wrap gap-4 mb-4 text-foreground">
+                <div className="flex items-center">
+                  <Calendar className="h-5 w-5 mr-2 text-foreground" />
+                  <span>2023 - 2025</span>
+                </div>
+                <div className="flex items-center">
+                  <User className="h-5 w-5 mr-2 text-foreground" />
+                  <span>with Seollee Park and Jennifer Ostrowski</span>
+                </div>
+              </div>
+              <p className="text-foreground mb-6">
+                This randomized controlled trial in Gombe State, Nigeria studies whether integrating Problem Management
+                Plus (PM+), a WHO-designed low-intensity psychological intervention, into nutrition programs can improve
+                maternal psychosocial wellbeing and child outcomes. The project enrolled 754 caregiver-child pairs after
+                screening more than 5,400 caregivers and measures impacts across maternal wellbeing, caregiving, child
+                feeding, development, nutrition, and health, with additional mechanisms on empowerment and intra-household
+                dynamics.
+              </p>
+            </div>
+
+            <div
+              className="bg-card rounded-lg shadow-md p-8 hover:shadow-xl transition-shadow duration-300"
+              id="organic-child-nutrition"
+            >
+              <h3 className="text-2xl font-bold mb-3 text-foreground">
+                Organic Farming Training, Child Nutrition, and Intra-Household Mechanisms in Rural Philippines
+              </h3>
+              <div className="flex flex-wrap gap-4 mb-4 text-foreground">
+                <div className="flex items-center">
+                  <User className="h-5 w-5 mr-2 text-foreground" />
+                  <span>with Shanthi Manian, Gregmar I. Galinato, Seollee Park, Suzette P. Galinato, Christian Paul L. Fang, Amelia Bello, Shaira Mae C. Calayugan, and Lorna Sister</span>
+                </div>
+              </div>
+              <p className="text-foreground mb-6">
+                This project examines whether organic farming technology training affects child anthropometric and
+                nutritional outcomes in rural Philippines, and through which household mechanisms those effects may
+                arise. Using experimental household decision-making games, we construct an intra-household bargaining
+                power index and study changes in expenditures and time allocation. Intention-to-treat estimates show no
+                significant child-outcome effects, while local average treatment effect estimates suggest meaningful gains
+                among households that adopt the technologies.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Other Publications and Projects */}
+      <section className="py-16 bg-card" id="other-projects">
+        <div className="container mx-auto px-4">
+          <h2 className="text-3xl font-bold mb-12 text-foreground">Other Publications and Projects</h2>
+
+          <div className="space-y-12">
 
             <div
               className="bg-card rounded-lg shadow-md p-8 hover:shadow-xl transition-shadow duration-300"
@@ -164,12 +242,55 @@ export default function ResearchPage() {
                 </div>
                 <div className="flex items-center">
                   <User className="h-5 w-5 mr-2 text-foreground" />
-                  <span>with Xiaorui Qu, Qinan Lu, Liufang Su and Gunning Shi</span>
+                  <span>with Xiaorui Qiu, Qinan Lu, Liufang Su, and Guanming Shi; under review at Economic Modelling</span>
                 </div>
               </div>
               <p className="text-foreground mb-6">
-                This paper investigates the potential influence of public sentiment and health policies on behavioral changes, specifically focusing on mobility during COVID-19. We employ daily counts of COVID-related tweets and sentiment trends derived using a natural language processing model to gauge public sentiment. Using Regression Discontinuity in Time Series (RDiT) method with county-level daily data from March to April 2020, we find that lockdown implementation leads to a significant 5.5% reduction in mobility, but this impact is only observed for ten days. Importantly, neutral-tone sentiment has the most pronounced negative impact on mobility compared to both negative and positive sentiments—substituting 3% of positive sentiment tweets with neutral-tone sentiment results in similar magnitude effects on mobility reduction as lockdown policies. This emphasizes the importance of considering public sentiment alongside policy measures to avoid overestimation issues.
+                This study uses county-level COVID-19 tweet sentiment from March to April 2020 to evaluate lockdown
+                effects on mobility. Using a Regression Discontinuity in Time model, we find that lockdowns reduced
+                mobility by 5.5% for about 10 days and that neutral-tone sentiment had the strongest negative association
+                with mobility indices, highlighting the role of public sentiment in evaluating policy effects.
               </p>
+            </div>
+
+            <div className="bg-card rounded-lg shadow-md p-8 hover:shadow-xl transition-shadow duration-300">
+              <h3 className="text-2xl font-bold mb-3 text-foreground">
+                The Impacts of COVID-19 on Containerized Agricultural Exports
+              </h3>
+              <div className="flex flex-wrap gap-4 mb-4 text-foreground">
+                <div className="flex items-center">
+                  <User className="h-5 w-5 mr-2 text-foreground" />
+                  <span>with Jake Wagner, Eric Jessup, and Ben Kenner</span>
+                </div>
+              </div>
+              <p className="text-foreground mb-6">
+                This project analyzes disruptions from COVID-19 to U.S. agricultural container exports, focusing on
+                logistics bottlenecks and supply-chain resilience across ports, commodities, and destination markets.
+              </p>
+            </div>
+
+            <div className="bg-card rounded-lg shadow-md p-8 hover:shadow-xl transition-shadow duration-300">
+              <h3 className="text-2xl font-bold mb-3 text-foreground">Optimal Pricing Policies for Campus Parking</h3>
+              <div className="flex flex-wrap gap-4 mb-4 text-foreground">
+                <div className="flex items-center">
+                  <Calendar className="h-5 w-5 mr-2 text-foreground" />
+                  <span>Draft available upon request</span>
+                </div>
+                <div className="flex items-center">
+                  <User className="h-5 w-5 mr-2 text-foreground" />
+                  <span>with Jake Wagner and David Moore</span>
+                </div>
+              </div>
+              <p className="text-foreground mb-6">
+                This project explores efficient campus parking pricing structures that balance demand management,
+                revenue generation, and equity concerns.
+              </p>
+              <div className="bg-card p-4 rounded-lg mb-6">
+                <h4 className="font-semibold text-foreground mb-2">Presentation:</h4>
+                <ul className="list-disc list-inside text-foreground">
+                  <li>Region 10 Transportation Conference, October 2022</li>
+                </ul>
+              </div>
             </div>
           </div>
         </div>

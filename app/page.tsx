@@ -80,7 +80,8 @@ export default function Home() {
               <p className="text-foreground mb-4">
                 I have experience in field research, experimental design, and data analysis. My current work examines
                 the effects of Problem Management Plus (PM+) intervention on maternal mental health and child
-                undernutrition in Gombe, Nigeria, as well as environmental protection policies in China.
+                undernutrition in Gombe, Nigeria, environmental protection policies in China, and LLM-based respondent
+                simulation for social science research.
               </p>
               <p className="text-foreground mb-6">
                 My teaching style emphasizes student engagement through diverse methods, including <Link href="/teaching/335" className="text-[color:hsl(var(--primary))] hover:underline">self-designed interactive games</Link>.
@@ -141,7 +142,7 @@ export default function Home() {
                   <div className="bg-foreground rounded-full p-1 mr-3 mt-1">
                     <div className="w-2 h-2 bg-foreground rounded-full"></div>
                   </div>
-                  <span className="text-foreground">Transportation Economics</span>
+                  <span className="text-foreground">Social Simulation</span>
                 </li>
               </ul>
             </div>
@@ -165,8 +166,8 @@ export default function Home() {
             </div>
             <div className="flex flex-col md:flex-row items-center justify-between bg-card rounded-lg px-8 py-6 shadow-md">
               <div>
-                <h3 className="text-xl font-bold mb-2 text-foreground">Competing for Clean Air</h3>
-                <p className="text-foreground mb-2 max-w-2xl">How cities compete to avoid government scrutiny creates strategic pollution reduction that's 4x more effective than previously measured, revealing the hidden power of ranking-based environmental policies in driving local government behavior.</p>
+                <h3 className="text-xl font-bold mb-2 text-foreground">When the Worst Compete</h3>
+                <p className="text-foreground mb-2 max-w-2xl">How ranking-based environmental governance changes local government behavior, showing that cities at risk of Environmental Protection Interviews strategically reduce pollution around evaluation windows.</p>
               </div>
               <Button asChild className="button-metallic mt-4 md:mt-0 md:ml-8">
                 <Link href="/research#clean-air">Learn More</Link>
@@ -174,11 +175,11 @@ export default function Home() {
             </div>
             <div className="flex flex-col md:flex-row items-center justify-between bg-card rounded-lg px-8 py-6 shadow-md">
               <div>
-                <h3 className="text-xl font-bold mb-2 text-foreground">Birth Timing Decisions</h3>
-                <p className="text-foreground mb-2 max-w-2xl">Examining how women's education and human capital development reshape fertility decisions under China's evolving population policies, revealing unintended consequences of how investment in women's skills changes the calculus of family planning in modern China.</p>
+                <h3 className="text-xl font-bold mb-2 text-foreground">LLM Survey Respondent Simulation</h3>
+                <p className="text-foreground mb-2 max-w-2xl">Auditing when simulated survey respondents preserve individual and distributional variation, and when accuracy metrics reward collapse toward the most common outcome.</p>
               </div>
               <Button asChild className="button-metallic mt-4 md:mt-0 md:ml-8">
-                <Link href="/research#birth-timing">Learn More</Link>
+                <Link href="/research#llm-survey-respondents">Learn More</Link>
               </Button>
             </div>
           </div>
