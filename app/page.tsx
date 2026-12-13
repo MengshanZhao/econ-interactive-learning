@@ -268,66 +268,6 @@ export default function Home() {
         </div>
       </section>
 
-      {/* References */}
-      <section className="py-16 bg-background">
-        <div className="container mx-auto px-4">
-          <h2 className="text-3xl font-bold mb-8 text-foreground">References</h2>
-          <div className="grid md:grid-cols-2 gap-8">
-            <div className="bg-card p-6 rounded-lg shadow-md">
-              <h3 className="text-xl font-bold mb-3 text-foreground">Chair: Seollee Park</h3>
-              <p className="text-foreground mb-2">Assistant Professor</p>
-              <p className="text-foreground mb-2">School of Economic Sciences & Paul G. Allen School for Global Health</p>
-              <p className="text-foreground mb-2">Washington State University</p>
-              <p className="text-foreground mb-2">2020 NE Wilson Rd, Pullman, WA 99163</p>
-              <p className="text-foreground mb-2">
-                Email: <a href="mailto:seollee.park@wsu.edu" className="text-[color:hsl(var(--primary))] hover:underline">seollee.park@wsu.edu</a>
-              </p>
-              <p className="text-foreground">
-                Phone: <a href="tel:5093358521" className="text-[color:hsl(var(--primary))] hover:underline">509-335-8521</a>
-              </p>
-            </div>
-            <div className="bg-card p-6 rounded-lg shadow-md">
-              <h3 className="text-xl font-bold mb-3 text-foreground">Benjamin Cowan</h3>
-              <p className="text-foreground mb-2">Professor</p>
-              <p className="text-foreground mb-2">School of Economic Sciences</p>
-              <p className="text-foreground mb-2">Washington State University</p>
-              <p className="text-foreground mb-2">Pullman, WA 99163</p>
-              <p className="text-foreground mb-2">
-                Email: <a href="mailto:ben.cowan@wsu.edu" className="text-[color:hsl(var(--primary))] hover:underline">ben.cowan@wsu.edu</a>
-              </p>
-              <p className="text-foreground">
-                Phone: <a href="tel:5093352184" className="text-[color:hsl(var(--primary))] hover:underline">509-335-2184</a>
-              </p>
-            </div>
-            <div className="bg-card p-6 rounded-lg shadow-md">
-              <h3 className="text-xl font-bold mb-3 text-foreground">Shanthi Manian</h3>
-              <p className="text-foreground mb-2">Associate Professor</p>
-              <p className="text-foreground mb-2">School of Economic Sciences & Paul G. Allen School for Global Health</p>
-              <p className="text-foreground mb-2">Washington State University</p>
-              <p className="text-foreground mb-2">Pullman, WA 99163</p>
-              <p className="text-foreground mb-2">
-                Email: <a href="mailto:shanthi.manian@wsu.edu" className="text-[color:hsl(var(--primary))] hover:underline">shanthi.manian@wsu.edu</a>
-              </p>
-              <p className="text-foreground">
-                Phone: <a href="tel:5093358739" className="text-[color:hsl(var(--primary))] hover:underline">509-335-8739</a>
-              </p>
-            </div>
-            <div className="bg-card p-6 rounded-lg shadow-md">
-              <h3 className="text-xl font-bold mb-3 text-foreground">Gregmar I. Galinato</h3>
-              <p className="text-foreground mb-2">Professor</p>
-              <p className="text-foreground mb-2">School of Economic Sciences</p>
-              <p className="text-foreground mb-2">Washington State University</p>
-              <p className="text-foreground mb-2">Pullman, WA 99163</p>
-              <p className="text-foreground mb-2">
-                Email: <a href="mailto:ggalinato@wsu.edu" className="text-[color:hsl(var(--primary))] hover:underline">ggalinato@wsu.edu</a>
-              </p>
-              <p className="text-foreground">
-                Phone: <a href="tel:5093356382" className="text-[color:hsl(var(--primary))] hover:underline">509-335-6382</a>
-              </p>
-            </div>
-          </div>
-        </div>
-      </section>
     </div>
   )
 }

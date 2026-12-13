@@ -17,6 +17,40 @@ export default function ResearchPage() {
         </div>
       </section>
 
+      {/* Job Market Paper */}
+      <section className="py-16 bg-card" id="job-market-paper">
+        <div className="container mx-auto px-4">
+          <h2 className="text-3xl font-bold mb-12 text-foreground">Job Market Paper</h2>
+
+          <div className="space-y-12">
+            <div
+              className="bg-card rounded-lg shadow-md p-8 hover:shadow-xl transition-shadow duration-300"
+              id="maternal-health"
+            >
+              <h3 className="text-2xl font-bold mb-3 text-foreground">
+                Maternal Mental Health, Women's Agency, and Child Nutrition: Evidence from a Field Experiment in
+                Nigeria
+              </h3>
+              <div className="flex flex-wrap gap-4 mb-4 text-foreground">
+                <div className="flex items-center">
+                  <User className="h-5 w-5 mr-2 text-foreground" />
+                  <span>with Seollee Park and Jennifer Ostrowski</span>
+                </div>
+              </div>
+              <p className="text-foreground mb-6">
+                We embed Problem Management Plus (PM+), a five-week psychological intervention designed by the WHO for
+                delivery by lay health workers, in community-based treatment of severe acute malnutrition in Gombe
+                State, Nigeria, and randomly assign 790 distressed but largely subclinical caregivers to PM+ plus
+                standard treatment or standard treatment alone. PM+ improves maternal mental health by 0.15 SD and
+                children's weight-for-height z-scores by 0.21 SD, and reduces relapse to severe acute malnutrition
+                seven months after treatment by 5.0 percentage points, about half the control mean. Treated caregivers
+                spend about one more hour a day on childcare and report less intimate partner violence (0.14 SD).
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* Paper under Revision */}
       <section className="py-16 bg-card" id="paper-under-revision">
         <div className="container mx-auto px-4">
@@ -68,27 +102,42 @@ export default function ResearchPage() {
           <div className="space-y-12">
             <div
               className="bg-card rounded-lg shadow-md p-8 hover:shadow-xl transition-shadow duration-300"
-              id="maternal-health"
+              id="llm-survey-respondents"
             >
               <h3 className="text-2xl font-bold mb-3 text-foreground">
-                Maternal Mental Health, Women's Agency, and Child Nutrition: Evidence from a Field Experiment in
-                Nigeria
+                Accuracy Can Reward Collapse: A Field Audit of LLM Survey Respondents
               </h3>
               <div className="flex flex-wrap gap-4 mb-4 text-foreground">
                 <div className="flex items-center">
+                  <Calendar className="h-5 w-5 mr-2 text-foreground" />
+                  <span>Draft Available</span>
+                </div>
+                <div className="flex items-center">
                   <User className="h-5 w-5 mr-2 text-foreground" />
-                  <span>with Seollee Park and Jennifer Ostrowski</span>
+                  <span>with Seollee Park</span>
                 </div>
               </div>
               <p className="text-foreground mb-6">
-                We embed Problem Management Plus (PM+), a five-week psychological intervention designed by the WHO for
-                delivery by lay health workers, in community-based treatment of severe acute malnutrition in Gombe
-                State, Nigeria, and randomly assign 790 distressed but largely subclinical caregivers to PM+ plus
-                standard treatment or standard treatment alone. PM+ improves maternal mental health by 0.15 SD and
-                children's weight-for-height z-scores by 0.21 SD, and reduces relapse to severe acute malnutrition
-                seven months after treatment by 5.0 percentage points, about half the control mean. Treated caregivers
-                spend about one more hour a day on childcare and report less intimate partner violence (0.14 SD).
+                This paper tests whether LLM-simulated respondents reproduce the follow-up mental health of 642
+                caregivers in the Nigeria trial. Methods with low average error can still predict improvement for
+                nearly every caregiver (97–99.8%, against 75% observed), so average accuracy can reward models that
+                collapse onto the cohort's most common direction of change. We compare direct structured-context LLM
+                prompting, supervised random-forest prediction, and Layered Respondent Simulation across five fidelity
+                axes: raw error, mean-matched error, variance preservation, severe-tail recall, and individual residual
+                alignment. Respondent simulation has no single validity score: simulators need checks on spread and
+                tails as well as on accuracy.
               </p>
+              <div className="mb-6">
+                <a
+                  href="https://drive.google.com/file/d/1N3gOFo52ymm5tbo5tyaiwlS49XuzoPMD/view?usp=sharing"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 px-4 py-2 bg-[color:hsl(var(--primary))] text-white rounded-lg hover:opacity-90 transition-opacity"
+                >
+                  <Download className="h-5 w-5" />
+                  <span>Download Draft</span>
+                </a>
+              </div>
             </div>
 
             <div
@@ -97,7 +146,6 @@ export default function ResearchPage() {
             >
               <h3 className="text-2xl font-bold mb-3 text-foreground">
                 When the Worst Compete: Strategic Responses to Environmental Protection Interviews in China
-                <span className="text-lg font-semibold text-[color:hsl(var(--primary))] ml-2">(Job Market Paper)</span>
               </h3>
               <div className="flex flex-wrap gap-4 mb-4 text-foreground">
                 <div className="flex items-center">
@@ -135,46 +183,6 @@ export default function ResearchPage() {
                   <li>Selected for presentation at 2025 AAEA Annual Meeting</li>
                   <li>Northwest Development Workshop, June 2024</li>
                 </ul>
-              </div>
-            </div>
-
-            <div
-              className="bg-card rounded-lg shadow-md p-8 hover:shadow-xl transition-shadow duration-300"
-              id="llm-survey-respondents"
-            >
-              <h3 className="text-2xl font-bold mb-3 text-foreground">
-                Accuracy Can Reward Collapse: A Field Audit of LLM Survey Respondents
-              </h3>
-              <div className="flex flex-wrap gap-4 mb-4 text-foreground">
-                <div className="flex items-center">
-                  <Calendar className="h-5 w-5 mr-2 text-foreground" />
-                  <span>Draft Available</span>
-                </div>
-                <div className="flex items-center">
-                  <User className="h-5 w-5 mr-2 text-foreground" />
-                  <span>with Seollee Park</span>
-                </div>
-              </div>
-              <p className="text-foreground mb-6">
-                This paper tests whether LLM-simulated respondents reproduce the follow-up mental health of 642
-                caregivers in the Nigeria trial. Methods with low average error can still predict improvement for
-                nearly every caregiver (97–99.8%, against 75% observed), so average accuracy can reward models that
-                collapse onto the cohort's most common direction of change. We compare direct structured-context LLM
-                prompting, supervised random-forest prediction, and Layered Respondent Simulation across five fidelity
-                axes: raw error, mean-matched error, variance preservation, severe-tail recall, and individual residual
-                alignment. Respondent simulation has no single validity score: simulators need checks on spread and
-                tails as well as on accuracy.
-              </p>
-              <div className="mb-6">
-                <a
-                  href="https://drive.google.com/file/d/1N3gOFo52ymm5tbo5tyaiwlS49XuzoPMD/view?usp=sharing"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 px-4 py-2 bg-[color:hsl(var(--primary))] text-white rounded-lg hover:opacity-90 transition-opacity"
-                >
-                  <Download className="h-5 w-5" />
-                  <span>Download Draft</span>
-                </a>
               </div>
             </div>
 
