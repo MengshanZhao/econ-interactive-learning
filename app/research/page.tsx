@@ -72,7 +72,7 @@ export default function ResearchPage() {
                 </div>
                 <div className="flex items-center">
                   <User className="h-5 w-5 mr-2 text-foreground" />
-                  <span>with Seollee Park, Shanthi Manian, Gregmar I. Galinato, Suzette P. Galinato, Christian Paul L. Fang, Amelia Bello, Shaira Mae C. Calayugan, and Lorna Sister</span>
+                  <span>Seollee Park, <strong>Mengshan Zhao</strong>, Shanthi Manian, Gregmar I. Galinato, Suzette P. Galinato, Christian Paul L. Fang, Amelia Bello, Shaira Mae C. Calayugan, and Lorna Sister</span>
                 </div>
               </div>
               <p className="text-foreground mb-6">

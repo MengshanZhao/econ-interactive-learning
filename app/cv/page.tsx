@@ -205,7 +205,7 @@ export default function CVPage() {
                 <div className="space-y-6">
                   <div>
                     <h5 className="text-lg font-semibold text-gray-800 mb-2">When Sustainability Shifts the Burden: Agricultural Technology Adoption, Household Wealth, and Female Labor</h5>
-                    <p className="text-gray-600 italic mb-2">with Seollee Park, Shanthi Manian, Gregmar I. Galinato, Suzette P. Galinato, Christian Paul L. Fang, Amelia Bello, Shaira Mae C. Calayugan, and Lorna Sister. Revise and resubmit, World Development</p>
+                    <p className="text-gray-600 italic mb-2">Seollee Park, <strong>Mengshan Zhao</strong>, Shanthi Manian, Gregmar I. Galinato, Suzette P. Galinato, Christian Paul L. Fang, Amelia Bello, Shaira Mae C. Calayugan, and Lorna Sister. Revise and resubmit, World Development</p>
                     <p className="text-gray-600">
                       We conduct a randomized controlled trial among 600 vegetable farming households in the Philippines to evaluate the causal impact of organic vegetable technology adoption on crop productivity and intrahousehold labor allocation. Training and starter kits significantly increased organic technology adoption in both the short and medium run. We do not find any significant treatment effects on the aggregate number of workers or person-days. However, aggregate effects mask wealth-dependent heterogeneity in female labor. Analyses by baseline wealth suggest that the intervention increased female labor among the wealthiest tertile, driven by time dedicated to fertilizer application. We find no overall effects on crop revenue or farm profitability.
                     </p>
