@@ -32,7 +32,8 @@ export default function HeroSection() {
           <div className="flex-1 space-y-6">
             <div>
               <h1 className="text-4xl md:text-5xl font-extrabold mb-2 text-white tracking-tight">Hello! <span className="block text-white">I'm Mengshan Zhao.</span></h1>
-              <p className="text-xl md:text-2xl mb-2 text-white font-medium">PhD Candidate in Agricultural Economics, Washington State University.</p>
+              <p className="text-xl md:text-2xl mb-2 text-white font-medium">Postdoctoral Research Associate, Purdue University.</p>
+              <p className="text-base md:text-lg text-white/90">Ph.D. in Agricultural Economics, Washington State University, 2026.</p>
             </div>
             <div className="flex gap-4 mt-6">
               <Link href="/research">

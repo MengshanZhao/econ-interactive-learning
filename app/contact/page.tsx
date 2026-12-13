@@ -29,11 +29,11 @@ export default function ContactPage() {
                     <div>
                       <h3 className="text-lg font-semibold text-foreground mb-1">Location</h3>
                       <p className="text-foreground">
-                        School of Economic Sciences
+                        Department of Pharmacy Practice, College of Pharmacy
                         <br />
-                        Washington State University
+                        Purdue University
                         <br />
-                        Pullman, Washington, US
+                        West Lafayette, Indiana, US
                       </p>
                     </div>
                   </div>
@@ -44,8 +44,8 @@ export default function ContactPage() {
                     </div>
                     <div>
                       <h3 className="text-lg font-semibold text-foreground mb-1">Email</h3>
-                      <a href="mailto:mengshan.zhao@wsu.edu" className="text-foreground hover:text-shine-purple">
-                        mengshan.zhao@wsu.edu
+                      <a href="mailto:zhao1718@purdue.edu" className="text-foreground hover:text-shine-purple">
+                        zhao1718@purdue.edu
                       </a>
                     </div>
                   </div>

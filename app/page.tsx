@@ -74,14 +74,17 @@ export default function Home() {
             <div className="animate-fade-in">
               <h2 className="text-3xl font-bold mb-6 text-foreground">About Me</h2>
               <p className="text-foreground mb-4">
-                I am a PhD candidate in Agricultural Economics at Washington State University, expecting to graduate in
-                May 2026. My research focuses on development economics, health outcomes, and environmental policy.
+                I am a Postdoctoral Research Associate in the College of Pharmacy at Purdue University. I received my
+                Ph.D. in Agricultural Economics from Washington State University in 2026. My research is in development
+                and health economics.
               </p>
               <p className="text-foreground mb-4">
-                I have experience in field research, experimental design, and data analysis. My current work examines
-                the effects of Problem Management Plus (PM+) intervention on maternal mental health and child
-                undernutrition in Gombe, Nigeria, environmental protection policies in China, and LLM-based respondent
-                simulation for social science research.
+                I work on field experiments and on simulation tools that are tested against them. In Gombe State,
+                Nigeria, I work on a randomized trial of Problem Management Plus (PM+) for caregivers of children in
+                treatment for severe acute malnutrition, and I use its follow-up data to audit LLM-simulated survey
+                respondents. At Purdue, I build microsimulations of AI adoption in health systems and study whether AI
+                research reaches health-policy decisions. I also study environmental enforcement and fertility policy
+                in China.
               </p>
               <p className="text-foreground mb-6">
                 My teaching style emphasizes student engagement through diverse methods, including <Link href="/teaching/335" className="text-[color:hsl(var(--primary))] hover:underline">self-designed interactive games</Link>.
@@ -89,12 +92,12 @@ export default function Home() {
               <div className="space-y-3">
                 <div className="flex items-center text-foreground">
                   <MapPin className="h-5 w-5 mr-2 text-foreground" />
-                  <span>Pullman, Washington, US</span>
+                  <span>Purdue University, West Lafayette, Indiana, US</span>
                 </div>
                 <div className="flex items-center text-foreground">
                   <Mail className="h-5 w-5 mr-2 text-foreground" />
-                  <a href="mailto:mengshan.zhao@wsu.edu" className="hover:text-foreground transition-colors">
-                    mengshan.zhao@wsu.edu
+                  <a href="mailto:zhao1718@purdue.edu" className="hover:text-foreground transition-colors">
+                    zhao1718@purdue.edu
                   </a>
                 </div>
                 <div className="flex items-center text-foreground">
@@ -158,7 +161,7 @@ export default function Home() {
             <div className="flex flex-col md:flex-row items-center justify-between bg-card rounded-lg px-8 py-6 shadow-md">
               <div>
                 <h3 className="text-xl font-bold mb-2 text-foreground">Maternal Health & Field Research in Nigeria</h3>
-                <p className="text-foreground mb-2 max-w-2xl">Investigating how maternal psychological support interventions can improve both maternal well-being and child nutrition outcomes, offering a potentially cost-efficient approach to addressing interconnected health challenges in vulnerable populations.</p>
+                <p className="text-foreground mb-2 max-w-2xl">A randomized trial in Gombe State that embeds the WHO's Problem Management Plus in treatment for severe acute malnutrition. Psychological support for caregivers improved maternal mental health and children's growth, and reduced relapse seven months later by about half.</p>
               </div>
               <Button asChild className="button-metallic mt-4 md:mt-0 md:ml-8">
                 <Link href="/research#maternal-health">Learn More</Link>
@@ -182,6 +185,15 @@ export default function Home() {
                 <Link href="/research#llm-survey-respondents">Learn More</Link>
               </Button>
             </div>
+            <div className="flex flex-col md:flex-row items-center justify-between bg-card rounded-lg px-8 py-6 shadow-md">
+              <div>
+                <h3 className="text-xl font-bold mb-2 text-foreground">Who Buys and Whom It Replaces: AI Scribes in Health Systems</h3>
+                <p className="text-foreground mb-2 max-w-2xl">A microsimulation that follows each ambient AI-scribe license from purchase to use, time saved, and cash, with time savings fitted to one randomized trial and tested on a second. In an illustrative three-hospital system, ended human-scribe contracts supplied 80% of the cash returned.</p>
+              </div>
+              <Button asChild className="button-metallic mt-4 md:mt-0 md:ml-8">
+                <Link href="/research#ai-scribes">Learn More</Link>
+              </Button>
+            </div>
           </div>
           <div className="text-center mt-10">
             <Button asChild className="button-metallic">
@@ -203,13 +215,13 @@ export default function Home() {
               </div>
               <div className="space-y-6">
                 <div className="border-l-2 border-foreground pl-4 ml-4">
-                  <h4 className="text-lg font-semibold text-foreground">Ph.D. in Agriculture Economics</h4>
+                  <h4 className="text-lg font-semibold text-foreground">Ph.D. in Agricultural Economics</h4>
                   <p className="text-foreground">Washington State University</p>
-                  <p className="text-foreground text-sm">2021 - Expected May 2026</p>
+                  <p className="text-foreground text-sm">2021 - 2026</p>
                   <p className="text-foreground mt-1">GPA: 3.9/4.0</p>
                 </div>
                 <div className="border-l-2 border-foreground pl-4 ml-4">
-                  <h4 className="text-lg font-semibold text-foreground">Master's in Agriculture and Applied Economics</h4>
+                  <h4 className="text-lg font-semibold text-foreground">M.S. in Agricultural and Applied Economics</h4>
                   <p className="text-foreground">University of Wisconsin, Madison</p>
                   <p className="text-foreground text-sm">2019 - 2021</p>
                   <p className="text-foreground mt-1">GPA: 3.8/4.0</p>
@@ -223,9 +235,19 @@ export default function Home() {
               </div>
               <div className="space-y-6">
                 <div className="border-l-2 border-foreground pl-4 ml-4">
+                  <h4 className="text-lg font-semibold text-foreground">Postdoctoral Research Associate</h4>
+                  <p className="text-foreground">Purdue University, College of Pharmacy</p>
+                  <p className="text-foreground text-sm">2026 - Present</p>
+                  <p className="text-foreground mt-1">Mentor: Prof. Serena Jingchuan Guo</p>
+                  <p className="text-foreground mt-1">
+                    Microsimulation of ambient AI scribes in health systems, institutional governance of clinical AI,
+                    and a scoping review of whether AI research reaches health-policy decisions
+                  </p>
+                </div>
+                <div className="border-l-2 border-foreground pl-4 ml-4">
                   <h4 className="text-lg font-semibold text-foreground">Research Assistant</h4>
                   <p className="text-foreground">Washington State University</p>
-                  <p className="text-foreground text-sm">Jan 2023 - Present</p>
+                  <p className="text-foreground text-sm">2023 - 2026</p>
                   <p className="text-foreground mt-1">Supervisor: Prof. Seollee Park</p>
                   <p className="text-foreground mt-1">
                     Studying effects of PM+ intervention on maternal mental health and child undernutrition

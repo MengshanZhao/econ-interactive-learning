@@ -10,10 +10,53 @@ export default function ResearchPage() {
         <div className="container mx-auto px-4">
           <h1 className="text-4xl md:text-5xl font-bold mb-6">Research</h1>
           <p className="text-xl max-w-3xl">
-            My research spans development, health, environmental policy, and social simulation. I combine econometric
-            methods, randomized field experiments, administrative and survey data, and LLM-based simulation audits to
-            study policy design and household decision-making.
+            My research is in development and health economics. I combine randomized field experiments, causal
+            inference, and simulation, including LLM-based respondent simulation and microsimulation, to study how
+            interventions and new technologies change health, care, and work within households and health systems.
           </p>
+        </div>
+      </section>
+
+      {/* Paper under Revision */}
+      <section className="py-16 bg-card" id="paper-under-revision">
+        <div className="container mx-auto px-4">
+          <h2 className="text-3xl font-bold mb-12 text-foreground">Paper under Revision</h2>
+
+          <div className="space-y-12">
+            <div
+              className="bg-card rounded-lg shadow-md p-8 hover:shadow-xl transition-shadow duration-300"
+              id="organic-farming-gender"
+            >
+              <h3 className="text-2xl font-bold mb-3 text-foreground">
+                When Sustainability Shifts the Burden: Agricultural Technology Adoption, Household Wealth, and Female
+                Labor
+              </h3>
+              <div className="flex flex-wrap gap-4 mb-4 text-foreground">
+                <div className="flex items-center">
+                  <Calendar className="h-5 w-5 mr-2 text-foreground" />
+                  <span>Revise and resubmit, World Development</span>
+                </div>
+                <div className="flex items-center">
+                  <User className="h-5 w-5 mr-2 text-foreground" />
+                  <span>with Seollee Park, Shanthi Manian, Gregmar I. Galinato, Suzette P. Galinato, Christian Paul L. Fang, Amelia Bello, Shaira Mae C. Calayugan, and Lorna Sister</span>
+                </div>
+              </div>
+              <p className="text-foreground mb-6">
+                Interventions promoting sustainable agricultural technologies can reshape the gendered division of
+                labor within farm households, yet how these shifts unfold, and whether they improve or worsen
+                productivity, depends on the technologies households adopt. We conduct a randomized controlled trial
+                among 600 vegetable farming households in the Philippines to evaluate the causal impact of organic
+                vegetable technology adoption on crop productivity and intrahousehold labor allocation. Training and
+                starter kits significantly increased organic technology adoption in both the short and medium run. We
+                do not find any significant treatment effects on the aggregate number of workers or person-days.
+                However, aggregate effects mask wealth-dependent heterogeneity in female labor. Analyses by baseline
+                wealth suggest that the intervention increased female labor among the wealthiest tertile, driven by
+                time dedicated to fertilizer application. We find no overall effects on crop revenue or farm
+                profitability. These findings highlight how agricultural technology adoption can shift farm labor onto
+                women in wealthier households by changing production processes.
+              </p>
+            </div>
+          </div>
         </div>
       </section>
 
@@ -25,6 +68,31 @@ export default function ResearchPage() {
           <div className="space-y-12">
             <div
               className="bg-card rounded-lg shadow-md p-8 hover:shadow-xl transition-shadow duration-300"
+              id="maternal-health"
+            >
+              <h3 className="text-2xl font-bold mb-3 text-foreground">
+                Maternal Mental Health, Women's Agency, and Child Nutrition: Evidence from a Field Experiment in
+                Nigeria
+              </h3>
+              <div className="flex flex-wrap gap-4 mb-4 text-foreground">
+                <div className="flex items-center">
+                  <User className="h-5 w-5 mr-2 text-foreground" />
+                  <span>with Seollee Park and Jennifer Ostrowski</span>
+                </div>
+              </div>
+              <p className="text-foreground mb-6">
+                We embed Problem Management Plus (PM+), a five-week psychological intervention designed by the WHO for
+                delivery by lay health workers, in community-based treatment of severe acute malnutrition in Gombe
+                State, Nigeria, and randomly assign 790 distressed but largely subclinical caregivers to PM+ plus
+                standard treatment or standard treatment alone. PM+ improves maternal mental health by 0.15 SD and
+                children's weight-for-height z-scores by 0.21 SD, and reduces relapse to severe acute malnutrition
+                seven months after treatment by 5.0 percentage points, about half the control mean. Treated caregivers
+                spend about one more hour a day on childcare and report less intimate partner violence (0.14 SD).
+              </p>
+            </div>
+
+            <div
+              className="bg-card rounded-lg shadow-md p-8 hover:shadow-xl transition-shadow duration-300"
               id="clean-air"
             >
               <h3 className="text-2xl font-bold mb-3 text-foreground">
@@ -33,18 +101,19 @@ export default function ResearchPage() {
               </h3>
               <div className="flex flex-wrap gap-4 mb-4 text-foreground">
                 <div className="flex items-center">
-                  <Calendar className="h-5 w-5 mr-2 text-foreground" />
-                  <span>March 2024 - Current</span>
+                  <User className="h-5 w-5 mr-2 text-foreground" />
+                  <span>Single-authored</span>
                 </div>
               </div>
               <p className="text-foreground mb-6">
-                This paper studies the dynamic incentives embedded in China's Environmental Protection Interview (EPI),
-                a ranking-driven policy that targets underperforming cities. Using high-frequency air-quality data and a
-                Callaway-Sant'Anna difference-in-differences framework, I show that cities at risk of being treated reduce
-                PM2.5 by approximately 12.6 μg/m³, nearly three times prior estimates. Reductions peak around 21.7 μg/m³
-                in December, consistent with strategic abatement near evaluation windows, and generate measurable
-                healthcare cost savings during those periods. Political ties and proximity to capital-region oversight
-                shape when cities exert effort, highlighting both the promise and limits of rank-ordered policy design.
+                China's Environmental Protection Interviews publicly summon the leaders of cities with poor air-quality
+                rankings. Using high-frequency air-quality data and a staggered difference-in-differences design, I
+                show that cities respond to the risk of being interviewed, not only to the interview itself: at-risk
+                cities reduce PM2.5 by about 12.5 μg/m³, more than twice the 5.5 μg/m³ implied by comparing formally
+                interviewed cities, and the effect peaks at 21.7 μg/m³ in December, around the year-end evaluation.
+                Cities with extensive elite ties concentrate abatement around evaluation windows, while cities near the
+                capital region sustain it through the year. A tournament model that separates the cost of losing rank
+                from the cost of pollution damage explains both patterns.
               </p>
               <div className="mb-6">
                 <a
@@ -81,15 +150,20 @@ export default function ResearchPage() {
                   <Calendar className="h-5 w-5 mr-2 text-foreground" />
                   <span>Draft Available</span>
                 </div>
+                <div className="flex items-center">
+                  <User className="h-5 w-5 mr-2 text-foreground" />
+                  <span>with Seollee Park</span>
+                </div>
               </div>
               <p className="text-foreground mb-6">
-                This paper audits LLM respondent simulation in a six-month Nigerian caregiver field trial, showing that
-                average accuracy can reward models that collapse onto the cohort's most common direction of change. I
-                compare direct structured-context LLM prompting, supervised RandomForest prediction, and Layered
-                Respondent Simulation across five fidelity axes: raw error, mean-matched error, variance preservation,
-                severe-tail recall, and individual residual alignment. The results show that respondent simulation has
-                no single validity score: interpolation can win when strong item anchors exist, while explicit
-                population-prior design is needed for weak-anchor outcomes and distributional realism.
+                This paper tests whether LLM-simulated respondents reproduce the follow-up mental health of 642
+                caregivers in the Nigeria trial. Methods with low average error can still predict improvement for
+                nearly every caregiver (97–99.8%, against 75% observed), so average accuracy can reward models that
+                collapse onto the cohort's most common direction of change. We compare direct structured-context LLM
+                prompting, supervised random-forest prediction, and Layered Respondent Simulation across five fidelity
+                axes: raw error, mean-matched error, variance preservation, severe-tail recall, and individual residual
+                alignment. Respondent simulation has no single validity score: simulators need checks on spread and
+                tails as well as on accuracy.
               </p>
               <div className="mb-6">
                 <a
@@ -130,32 +204,91 @@ export default function ResearchPage() {
                 to greater policy compliance.
               </p>
             </div>
+          </div>
+        </div>
+      </section>
 
+      {/* Health AI and Health Policy */}
+      <section className="py-16 bg-card" id="health-ai">
+        <div className="container mx-auto px-4">
+          <h2 className="text-3xl font-bold mb-12 text-foreground">Health AI and Health Policy (Postdoctoral Research)</h2>
+
+          <div className="space-y-12">
             <div
               className="bg-card rounded-lg shadow-md p-8 hover:shadow-xl transition-shadow duration-300"
-              id="organic-farming-gender"
+              id="ai-scribes"
             >
               <h3 className="text-2xl font-bold mb-3 text-foreground">
-                Assessing the Impact of Organic Farm Training on Crop Productivity by Gender
+                Who Buys and Whom It Replaces: A Microsimulation of Financial Return on Ambient AI Scribes
               </h3>
               <div className="flex flex-wrap gap-4 mb-4 text-foreground">
                 <div className="flex items-center">
-                  <Calendar className="h-5 w-5 mr-2 text-foreground" />
-                  <span>Draft currently under review</span>
-                </div>
-                <div className="flex items-center">
                   <User className="h-5 w-5 mr-2 text-foreground" />
-                  <span>with Shanthi Manian, Gregmar I. Galinato, Seollee Park, Suzette P. Galinato, Christian Paul L. Fang, Amelia Bello, Shaira Mae C. Calayugan, and Lorna Sister</span>
+                  <span>with Yawen Guo, Kai Zheng, and Serena Jingchuan Guo</span>
                 </div>
               </div>
               <p className="text-foreground mb-6">
-                This randomized controlled trial evaluates how organic vegetable technology adoption affects crop
-                productivity and gendered labor allocation among 600 farming households in the Philippines. Training and
-                starter kits increased adoption of organic technologies, especially labor-intensive homemade fertilizers
-                and pesticides among poorer households. Aggregate labor effects mask important heterogeneity: poorer
-                households increased female labor in fertilizer and pesticide application, while wealthier households
-                reallocated labor toward market-ready inputs. The findings show how technology adoption can change
-                production processes and widen gender productivity gaps among poorer households.
+                Whether buying ambient artificial intelligence scribes pays for a health system is unclear. Our
+                microsimulation follows each license from purchase to use, time saved and cash in an illustrative
+                three-hospital system with 2,100 clinicians, with the time saving fitted to one randomized trial and
+                tested on a second. A system-wide purchase at $215 per clinician per month lost $0.29 million in year 1
+                and returned $0.85 million net in year 2. Ended human-scribe contracts supplied 80% of the cash
+                returned, so the return rested on the human scribes replaced and the price tier reached.
+              </p>
+              <p className="text-foreground mb-6">
+                <span className="font-semibold">Future work:</span> we are extending this microsimulation to Rad AI.
+                Rad AI is a generative AI tool that drafts the impression section of a radiology report from the
+                radiologist's dictated findings.
+              </p>
+            </div>
+
+            <div
+              className="bg-card rounded-lg shadow-md p-8 hover:shadow-xl transition-shadow duration-300"
+              id="ai-use-record"
+            >
+              <h3 className="text-2xl font-bold mb-3 text-foreground">
+                A Minimum AI Use Record for Institutional Governance of Clinical AI
+              </h3>
+              <div className="flex flex-wrap gap-4 mb-4 text-foreground">
+                <div className="flex items-center">
+                  <User className="h-5 w-5 mr-2 text-foreground" />
+                  <span>with Serena Jingchuan Guo</span>
+                </div>
+              </div>
+              <p className="text-foreground mb-6">
+                Hospital governance of artificial intelligence (AI) often assumes hospitals can identify when and how
+                AI is used in care, yet records of that use are incomplete. Published governance frameworks often do
+                not require a complete record, and only one of 40 AI policies for hospitals we reviewed does. We
+                propose a minimum AI use record that specifies who records each field and protects clinicians who
+                disclose their own AI use.
+              </p>
+            </div>
+
+            <div
+              className="bg-card rounded-lg shadow-md p-8 hover:shadow-xl transition-shadow duration-300"
+              id="ai-policy-review"
+            >
+              <h3 className="text-2xl font-bold mb-3 text-foreground">
+                Does AI Research Reach Health-Policy Decisions? A Scoping Review
+              </h3>
+              <div className="flex flex-wrap gap-4 mb-4 text-foreground">
+                <div className="flex items-center">
+                  <User className="h-5 w-5 mr-2 text-foreground" />
+                  <span>with Serena Jingchuan Guo</span>
+                </div>
+              </div>
+              <p className="text-foreground mb-6">
+                Many studies now apply artificial intelligence (AI) to population-health questions. Earlier reviews map
+                what AI could do for health policy, and the few that check real use cover seven to ten studies without
+                separating a recommended action from documented use. We map the field and follow the studies that link
+                to policy along the full chain, from a recommended action, to use by a public body, to what followed
+                from that use. Following PRISMA-ScR, we searched six databases (53,241 records) for English-language
+                primary studies published from 2010 to August 2026. Two LLM reviewers screened every title, abstract
+                and full text against written criteria, an LLM judge settled disagreements, and a blind human check
+                agreed with the AI decisions for 70 of 75 papers (κ = 0.87). Of 1,051 eligible studies, 88 met the
+                criteria for a link to policy, and a targeted search of US government AI inventories added 9. Of these
+                97, 60 recommend a specific action for a public body and 37 document use by one. Few AI studies of
+                population health lead to a documented decision by a public body.
               </p>
             </div>
           </div>
@@ -172,13 +305,11 @@ export default function ResearchPage() {
               className="bg-card rounded-lg shadow-md p-8 hover:shadow-xl transition-shadow duration-300"
               id="maternal-health-project"
             >
-              <h3 className="text-2xl font-bold mb-3 text-foreground">
-                Addressing Maternal Mental Health and Child Undernutrition in Nigeria through Psychological Support
-              </h3>
+              <h3 className="text-2xl font-bold mb-3 text-foreground">Next Phase of the Nigeria PM+ Trial</h3>
               <div className="flex flex-wrap gap-4 mb-4 text-foreground">
                 <div className="flex items-center">
                   <Calendar className="h-5 w-5 mr-2 text-foreground" />
-                  <span>2023 - 2025</span>
+                  <span>In preparation</span>
                 </div>
                 <div className="flex items-center">
                   <User className="h-5 w-5 mr-2 text-foreground" />
@@ -186,12 +317,9 @@ export default function ResearchPage() {
                 </div>
               </div>
               <p className="text-foreground mb-6">
-                This randomized controlled trial in Gombe State, Nigeria studies whether integrating Problem Management
-                Plus (PM+), a WHO-designed low-intensity psychological intervention, into nutrition programs can improve
-                maternal psychosocial wellbeing and child outcomes. The project enrolled 754 caregiver-child pairs after
-                screening more than 5,400 caregivers and measures impacts across maternal wellbeing, caregiving, child
-                feeding, development, nutrition, and health, with additional mechanisms on empowerment and intra-household
-                dynamics.
+                We will follow the children beyond the endline survey and estimate spillovers to their siblings.
+                Funding permitting (an application is in progress), we will also test computer-vision anthropometry as
+                a lower-cost way to measure child growth.
               </p>
             </div>
 
@@ -200,12 +328,12 @@ export default function ResearchPage() {
               id="organic-child-nutrition"
             >
               <h3 className="text-2xl font-bold mb-3 text-foreground">
-                Organic Farming Training, Child Nutrition, and Intra-Household Mechanisms in Rural Philippines
+                Organic Farming Training, Child Nutrition, and Intra-Household Mechanisms in the Rural Philippines
               </h3>
               <div className="flex flex-wrap gap-4 mb-4 text-foreground">
                 <div className="flex items-center">
                   <User className="h-5 w-5 mr-2 text-foreground" />
-                  <span>with Shanthi Manian, Gregmar I. Galinato, Seollee Park, Suzette P. Galinato, Christian Paul L. Fang, Amelia Bello, Shaira Mae C. Calayugan, and Lorna Sister</span>
+                  <span>with Seollee Park, Shanthi Manian, Gregmar I. Galinato, Suzette P. Galinato, Christian Paul L. Fang, Amelia Bello, Shaira Mae C. Calayugan, and Lorna Sister</span>
                 </div>
               </div>
               <p className="text-foreground mb-6">
@@ -221,12 +349,30 @@ export default function ResearchPage() {
         </div>
       </section>
 
-      {/* Other Publications and Projects */}
+      {/* Other Work */}
       <section className="py-16 bg-card" id="other-projects">
         <div className="container mx-auto px-4">
-          <h2 className="text-3xl font-bold mb-12 text-foreground">Other Publications and Projects</h2>
+          <h2 className="text-3xl font-bold mb-12 text-foreground">Other Work</h2>
 
           <div className="space-y-12">
+            <div
+              className="bg-card rounded-lg shadow-md p-8 hover:shadow-xl transition-shadow duration-300"
+              id="rwd-chapter"
+            >
+              <h3 className="text-2xl font-bold mb-3 text-foreground">
+                RWD for Clinical Trial Design and Pragmatic Trials
+              </h3>
+              <div className="flex flex-wrap gap-4 mb-4 text-foreground">
+                <div className="flex items-center">
+                  <User className="h-5 w-5 mr-2 text-foreground" />
+                  <span>with Jiang Bian, Shu Yang, and Noll Campbell</span>
+                </div>
+              </div>
+              <p className="text-foreground mb-6">
+                Chapter 12 in <em>Real-World Data, Real-World Evidence: Health Data Science and AI in Action</em>.
+                Wiley, in preparation.
+              </p>
+            </div>
 
             <div
               className="bg-card rounded-lg shadow-md p-8 hover:shadow-xl transition-shadow duration-300"
@@ -237,12 +383,8 @@ export default function ResearchPage() {
               </h3>
               <div className="flex flex-wrap gap-4 mb-4 text-foreground">
                 <div className="flex items-center">
-                  <Calendar className="h-5 w-5 mr-2 text-foreground" />
-                  <span>September 2020 - Current</span>
-                </div>
-                <div className="flex items-center">
                   <User className="h-5 w-5 mr-2 text-foreground" />
-                  <span>with Xiaorui Qiu, Qinan Lu, Liufang Su, and Guanming Shi; under review at Economic Modelling</span>
+                  <span>with Xiaorui Qiu, Qinan Lu, Liufang Su, and Guanming Shi</span>
                 </div>
               </div>
               <p className="text-foreground mb-6">
@@ -296,8 +438,8 @@ export default function ResearchPage() {
         </div>
       </section>
 
-      {/* Fieldwork Highlight: now placed after Working Papers */}
-      <section className="py-16 bg-card" id="maternal-health">
+      {/* Fieldwork Highlight */}
+      <section className="py-16 bg-card" id="fieldwork">
         <div className="container mx-auto px-4">
           <h2 className="text-3xl font-bold mb-8 text-foreground">Fieldwork Highlight: Maternal Health in Nigeria</h2>
 
@@ -315,25 +457,27 @@ export default function ResearchPage() {
               <h3 className="text-2xl font-bold mb-4 text-foreground">Problem Management Plus (PM+) Intervention</h3>
               <p className="text-foreground mb-4">
                 As part of my research on maternal mental health and child undernutrition, I conducted fieldwork in
-                Gombe, Nigeria. This project examines the effects of Problem Management Plus (PM+) intervention on
-                maternal mental health and child nutrition outcomes.
+                Gombe State, Nigeria, with the NGO Taimaka. The trial tests Problem Management Plus (PM+), a five-week
+                psychological intervention designed by the WHO, within community-based treatment of severe acute
+                malnutrition.
               </p>
               <p className="text-foreground mb-4">
-                Working closely with local teams, I helped design experiments and questionnaires for a randomized
-                control trial involving 800 caregivers. I also created audio assistant survey tools for sensitive
-                questions and trained data collectors in the field.
+                The trial screened more than 5,400 caregivers and enrolled 790 caregiver–child pairs at five outpatient
+                clinics. I contributed to survey design, developed an audio self-interview module, recorded in Hausa,
+                for questions on intimate partner violence, conducted the endline field training of enumerators, and
+                drafted the analysis code for the impact evaluation.
               </p>
               <p className="text-foreground mb-6">
-                This research aims to provide evidence-based recommendations for improving maternal mental health
-                interventions in low-resource settings and understanding their impact on child development outcomes.
+                PM+ improved maternal mental health and children's weight-for-height, and reduced relapse to severe
+                acute malnutrition seven months after treatment by about half.
               </p>
               <div className="flex items-center text-foreground mb-4">
                 <Calendar className="h-5 w-5 mr-2 text-foreground" />
-                <span>January 2023 - Present</span>
+                <span>2023 - Present</span>
               </div>
               <div className="flex items-center text-foreground">
                 <User className="h-5 w-5 mr-2 text-foreground" />
-                <span>Supervisor: Prof. Seollee Park</span>
+                <span>PI: Prof. Seollee Park</span>
               </div>
             </div>
           </div>

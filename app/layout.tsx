@@ -9,9 +9,9 @@ import { Analytics } from "@vercel/analytics/react"
 const inter = Inter({ subsets: ["latin"] })
 
 export const metadata = {
-  title: "Mengshan Zhao | Agricultural Economics PhD Candidate",
+  title: "Mengshan Zhao | Postdoctoral Research Associate, Purdue University",
   description:
-    "Personal academic website of Mengshan Zhao, PhD Candidate in Agricultural Economics at Washington State University",
+    "Personal academic website of Mengshan Zhao, Postdoctoral Research Associate at Purdue University, working on development and health economics",
     generator: 'v0.dev'
 }
 

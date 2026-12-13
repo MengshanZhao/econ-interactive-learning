@@ -9,7 +9,7 @@ export default function Footer() {
             <p className="text-center md:text-left">© {new Date().getFullYear()} Mengshan Zhao. All rights reserved.</p>
           </div>
           <div className="flex space-x-4">
-            <a href="mailto:mengshan.zhao@wsu.edu" className="text-gray-600 hover:text-shine-dark">
+            <a href="mailto:zhao1718@purdue.edu" className="text-gray-600 hover:text-shine-dark">
               <Mail className="h-5 w-5" />
               <span className="sr-only">Email</span>
             </a>
